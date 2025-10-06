@@ -1,0 +1,11 @@
+0 Arapaima
+1 Catfish
+2 Goby
+3 Gold Fish
+4 Grass Carp
+5 Human
+6 Mullet
+7 Perch
+8 Silver Carp
+9 Tilapia
+10 Trout
